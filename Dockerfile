@@ -1,6 +1,6 @@
 FROM alpine:latest
 
-LABEL org.opencontainers.image.source="https://github.com/infobarbosa/cassandra-gerador-esquema-infobarbank"
+LABEL org.opencontainers.image.source="https://github.com/labzinho/cassandra-gerador-esquema-infobarbank"
 LABEL org.opencontainers.image.description="Cria e carrega a keyspace Cassandra infobarbank, caso de uso das aulas de modelagem de dados."
 LABEL org.opencontainers.image.licenses="MIT"
 
