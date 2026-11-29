@@ -13,11 +13,11 @@ set -euo pipefail
 #      echo $GHCR_TOKEN | docker login ghcr.io -u infobarbosa --password-stdin
 #
 #   3. Após o primeiro push, tornar o pacote público em
-#      https://github.com/users/infobarbosa/packages/container/cassandra-gerador-esquema-infobarbank/settings
+#      https://github.com/orgs/labzinho/packages/container/cassandra-gerador-esquema-infobarbank/settings
 #      Pacotes no GHCR nascem privados: sem esse passo, o aluno recebe erro de
 #      autenticação ao executar o `docker compose up`.
 
-IMAGEM="ghcr.io/infobarbosa/cassandra-gerador-esquema-infobarbank"
+IMAGEM="ghcr.io/labzinho/cassandra-gerador-esquema-infobarbank"
 VERSAO="${1:-1.0}"
 
 docker push "${IMAGEM}:${VERSAO}"
